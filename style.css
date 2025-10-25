@@ -1,0 +1,257 @@
+*{
+    font-family:'poppins',sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(52, 51, 51);
+}
+header{
+    position: fixed;
+    top: 0;
+    margin: 0;
+    width: 100%;
+    z-index: 99;
+    background-color: rgb(3, 49, 232);
+}
+
+.nav{
+    max-width: 1200px;
+    margin: auto;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+}
+
+.box{
+    color: white;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    position: relative;
+}
+
+.card_count{
+    position: absolute;
+    background-color: red;
+    right: 0;
+    top: -2px;
+    padding: 3px;
+    height: 20px;
+    width: 20px;
+    line-height: 20px;
+    border-radius: 50%;
+    z-index: 99;
+}
+
+#cart-icon{
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding-top: 10px;
+}
+
+
+.container{
+    max-width: 1200px;
+    padding: 4rem;
+    margin: auto;
+    width: 100%;
+}
+.container .title{
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: white;
+    text-align: center;
+    
+}
+
+ .container .shop_content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,auto));
+    gap: 1.5rem;
+    justify-content: center;
+    align-content: center;
+}
+
+.container .shop_content .food-box{
+    position: relative;
+    padding: 7px;
+    background-color: #fff;
+    box-shadow: 0 3px 4px rgb(177, 175, 175);
+    border-radius: 3px;
+}
+
+.pic{
+overflow: hidden;
+}
+
+
+.pic:hover img{
+transform: scale(1.2);
+}
+img{
+    width: 100%;
+}
+ .pic img{
+   
+    transition: 0.4s;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+} 
+
+.container .shop_content .food-box .food-tittle{
+    font-size: 1.1rem;
+    font-weight: 600;
+    color:  rgb(198, 8, 46);
+    margin-bottom: 4px;
+    margin-top: 3px;
+}
+
+
+.container .shop_content .food-box .food-price{
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 8px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.container .shop_content .food-box #cart-icon{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: rgb(3, 169, 70);
+    padding: 6px;
+    cursor: pointer;
+    transition: 0.5s;
+    color: white;
+}
+
+.container .shop_content .food-box #cart-icon:hover{
+    background-color:  rgb(198, 8, 46);
+    color: rgb(2, 2, 2);
+}
+
+/* cart box */
+
+.cart{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 350px;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px;
+    background-color: #ffffff;
+    z-index: 100;
+}
+
+.cart-active{
+    right: 0;
+    transition: 0.5s;
+}
+
+.cart-title{
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgb(214, 207, 207);
+    padding-bottom: 20px;
+}
+.cart-box{
+    display: grid;
+    grid-template-columns: 32% 50% 18%;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+    border-bottom: 1px solid rgb(214, 207, 207);
+    padding-bottom: 10px;
+}
+
+.cart-img{
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border: 2px solid rgb(186, 180, 180);
+    padding: 4px;
+}
+
+.detail-box{
+    display: grid;
+    row-gap: 0.5rem;
+}
+
+.price-box{
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart-food-title{
+    font-weight: 500;
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: rgb(160, 19, 0);
+}
+
+.cart-quantity{
+    border: 1px solid black;
+    width: 40px;
+    outline: none;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.trash{
+    color: red;
+    font-size: 20px;
+}
+.trash:hover{
+    cursor: pointer;
+}
+
+
+.total{
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+  gap: 1px;
+}
+
+.total-title{
+   font-size: 1rem;
+   font-weight: 600;
+}
+
+.total-price{
+   margin-left: 0.5rem;
+}
+
+.btn-buy{
+    padding: 12px 20px;
+    background-color: black;
+    color: #fff;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.close{
+  position: absolute;
+  top: 1rem;
+  right: 0.8rem;
+  font-size: 30px;
+  cursor: pointer;
+}
